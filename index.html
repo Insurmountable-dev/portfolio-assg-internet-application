@@ -3,75 +3,284 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07031a">
+    <meta name="description" content="Kevin Njoroge — full-stack developer exploring web technologies and 3D graphics.">
+    
+    <title>Insurmountable-dev | Kevin Njoroge</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <link rel="stylesheet" href="./style.css">
-    <link type="image/svg+xml" href="favicon.svg" rel="icon">
-    <title>Insurmountable</title>
+
 </head>
 
 <body>
-    <!--Heading-->
+
     <header class="header">
 
-        <h2 class="portfolio-name">Insurmountable-dev</h2>
+        <a class="portfolio-name" href="#Home">Insurmountable<span>-dev</span></a>
 
-        <nav class="header-navigation">
-
+        <nav class="header-navigation" aria-label="Main navigation">
             <ul>
                 <li><a href="#Home">Home</a></li>
                 <li><a href="#About">About</a></li>
-                <li><a href="#Skils">Skills</a></li>
+                <li><a href="#Skills">Skills</a></li>
                 <li><a href="#Projects">Projects</a></li>
                 <li><a href="#Contacts">Contacts</a></li>
             </ul>
-
         </nav>
-
+        
     </header>
 
     <main>
-
-        <section class="home">
-
+        <!-- HOME -->
+        <section class="home page-section" id="Home">
             <div class="home-left-section">
-
-                <p class="text-html">
-                   < Hello<span> World /> </span>
-                </p>
-
-                <h2>KEVIN NJOROGE</h2>
-
+                <p class="text-html">&lt; Hello <span>World /&gt;</span></p>
+                <p class="eyebrow">FULL-STACK DEVELOPER &amp; CREATIVE TECHNOLOGIST</p>
+                <h1>KEVIN <span>NJOROGE</span></h1>
                 <p class="home-description">
-                    Full-stack developer who builds fast websites, solid APIs and 3D experiences that feel a little out of this world.
+                    I build fast websites, dependable APIs and interactive
+                    experiences — with a growing curiosity for 3D graphics
+                    and the technology behind them.
                 </p>
-                
                 <div class="home-navs">
-
-                    <button class="btn btn-primary" type="button">Explore My Work</button>
-                    <button class="btn btn-secondary" type ="button">Lets's Talks</button>
-                    
+                    <a class="btn btn-primary" href="#Projects">Explore my work <span>↗</span></a>
+                    <a class="btn btn-secondary" href="#Contacts">Let's talk</a>
                 </div>
-
+                <div class="home-note">
+                    <span class="status-dot"></span>
+                    <span>Curious mind. Constantly building.</span>
+                </div>
             </div>
 
+            <div class="home-right-section" aria-label="Technology orbit around profile image">
+                <div class="orbit-stage">
+                    <!-- Independent orbit rings: neither ring is nested inside the other. -->
+                    <div class="orbit-ring orbit-ring-outer">
+                        <span class="orbit-item" style="--angle: 0deg">
+                            <span class="work-pill work-pill-outer">HTML</span>
+                        </span>
+                        <span class="orbit-item" style="--angle: 90deg">
+                            <span class="work-pill work-pill-outer">CSS</span>
+                        </span>
+                        <span class="orbit-item" style="--angle: 180deg">
+                            <span class="work-pill work-pill-outer">JavaScript</span>
+                        </span>
+                        <span class="orbit-item" style="--angle: 270deg">
+                            <span class="work-pill work-pill-outer">WebGL</span>
+                        </span>
+                    </div>
 
-            <div class="home-right-section">
-                <div class="circle">
-                    <p>Typescript</p>
-                    <p>Javascript</p>
-                    <p>Html</p>
+                    <div class="orbit-ring orbit-ring-inner">
+                        <span class="orbit-item" style="--angle: 45deg">
+                            <span class="work-pill work-pill-inner">TypeScript</span>
+                        </span>
+                        <span class="orbit-item" style="--angle: 135deg">
+                            <span class="work-pill work-pill-inner">React</span>
+                        </span>
+                        <span class="orbit-item" style="--angle: 225deg">
+                            <span class="work-pill work-pill-inner">Node.js</span>
+                        </span>
+                        <span class="orbit-item" style="--angle: 315deg">
+                            <span class="work-pill work-pill-inner">Three.js</span>
+                        </span>
+                    </div>
+
+                    <div class="home-img-container">
+                        <img src="./insurmountable.jpeg" alt="Portrait of Kevin Njoroge">
+                        <span class="image-glow"></span>
+                    </div>
+                    <div class="orbit-core-label">BUILD<br>BEYOND</div>
                 </div>
-
-                <img loading="lazy" src="./insurmountable.jpeg" alt="profile">
-
             </div>
-
         </section>
 
+        <!-- ABOUT -->
+        <section class="about page-section" id="About">
+            <div class="section-heading">
+                <p class="section-tag">// GET TO KNOW ME</p>
+                <h2>ABOUT <span>ME</span></h2>
+                <p>A little about the person behind the code.</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-visual">
+                    <div class="about-image-frame">
+                        <div class="about-image-placeholder">K<span>N</span></div>
+                        <div class="about-image-caption">INSURMOUNTABLE.DEV</div>
+                    </div>
+                    <div class="about-floating-card">
+                        <span class="status-dot"></span>
+                        Always learning. Always building.
+                    </div>
+                </div>
+
+                <div class="about-information">
+                    <p class="about-intro">Hello, I'm Kevin Njoroge.</p>
+                    <h3>I turn ideas into <span>digital experiences.</span></h3>
+                    <p>
+                        I'm a developer interested in the intersection of
+                        software engineering, web technologies and interactive
+                        graphics.
+                    </p>
+                    <p>
+                        I enjoy understanding how systems work beneath the
+                        surface — from crafting responsive interfaces to
+                        developing APIs, designing databases and exploring
+                        real-time graphics.
+                    </p>
+                    <p>
+                        I'm focused on strengthening my engineering foundations
+                        and building useful, reliable products that solve
+                        meaningful problems.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item"><strong>01</strong><span>Build with purpose</span></div>
+                        <div class="stat-item"><strong>02</strong><span>Learn by creating</span></div>
+                        <div class="stat-item"><strong>∞</strong><span>Stay curious</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="skills page-section" id="Skills">
+            <div class="section-heading">
+                <p class="section-tag">// MY TOOLKIT</p>
+                <h2>TECH <span>STACK</span></h2>
+                <p>Tools and technologies I'm learning and using to build.</p>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-card skill-pink">
+                    <div class="skill-card-top"><span>01 / INTERFACES</span><b>&lt;/&gt;</b></div>
+                    <h3>Frontend Development</h3>
+                    <p>Responsive layouts, accessible interfaces and interactive web experiences.</p>
+                    <div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span><span>React</span></div>
+                </article>
+
+                <article class="skill-card skill-cyan">
+                    <div class="skill-card-top"><span>02 / SERVER</span><b>{ }</b></div>
+                    <h3>Backend Development</h3>
+                    <p>Server-side applications, REST APIs, authentication and application logic.</p>
+                    <div class="skill-tags"><span>Node.js</span><span>Express</span><span>REST APIs</span><span>JWT</span></div>
+                </article>
+
+                <article class="skill-card skill-gold">
+                    <div class="skill-card-top"><span>03 / DATA</span><b>DB</b></div>
+                    <h3>Database Engineering</h3>
+                    <p>Structuring data, modelling relationships and writing queries for applications.</p>
+                    <div class="skill-tags"><span>MySQL</span><span>MongoDB</span><span>SQL</span></div>
+                </article>
+
+                <article class="skill-card skill-purple">
+                    <div class="skill-card-top"><span>04 / VISUALS</span><b>◈</b></div>
+                    <h3>Graphics &amp; 3D</h3>
+                    <p>Exploring rendering, transformations, graphics pipelines and interactive 3D.</p>
+                    <div class="skill-tags"><span>WebGL</span><span>OpenGL</span><span>Three.js</span></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects page-section" id="Projects">
+            <div class="section-heading">
+                <p class="section-tag">// SELECTED WORK</p>
+                <h2>FEATURED <span>PROJECTS</span></h2>
+                <p>Selected projects, experiments and engineering work.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-art project-solar">
+                        <span class="project-index">PROJECT_01</span>
+                        <span class="project-symbol">☼</span>
+                        <span class="project-art-caption">ENERGY / ASSESSMENT</span>
+                    </div>
+                    <div class="project-information">
+                        <p class="project-category">FULL-STACK WEB APPLICATION</p>
+                        <h3>Solar Guard</h3>
+                        <p>A solar assessment platform for capturing household energy needs and calculating suitable solar system configurations.</p>
+                        <div class="project-tags"><span>React</span><span>Node.js</span><span>Express</span><span>MySQL</span></div>
+                        <a class="project-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">View project <span>↗</span></a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-art project-nexora">
+                        <span class="project-index">PROJECT_02</span>
+                        <span class="project-symbol">◷</span>
+                        <span class="project-art-caption">PEOPLE / ORGANISATION</span>
+                    </div>
+                    <div class="project-information">
+                        <p class="project-category">MANAGEMENT SYSTEM</p>
+                        <h3>Nexora Attendance</h3>
+                        <p>An attendance management system for organising members, meetings and attendance records through a centralised application.</p>
+                        <div class="project-tags"><span>JavaScript</span><span>Node.js</span><span>Express</span><span>MySQL</span></div>
+                        <a class="project-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">View project <span>↗</span></a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-art project-graphics">
+                        <span class="project-index">PROJECT_03</span>
+                        <span class="project-symbol">◇</span>
+                        <span class="project-art-caption">RENDERING / EXPERIMENTS</span>
+                    </div>
+                    <div class="project-information">
+                        <p class="project-category">GRAPHICS EXPERIMENT</p>
+                        <h3>Interactive 3D</h3>
+                        <p>A learning project exploring browser graphics, rendering concepts, mathematical transformations and interactive visual scenes.</p>
+                        <div class="project-tags"><span>JavaScript</span><span>WebGL</span><span>Three.js</span></div>
+                        <a class="project-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">View project <span>↗</span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contacts page-section" id="Contacts">
+            <div class="section-heading">
+                <p class="section-tag">// START A CONVERSATION</p>
+                <h2>LET'S <span>CONNECT</span></h2>
+                <p>Have an idea, opportunity or interesting problem? Get in touch.</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-information">
+                    <p class="contact-kicker">HAVE SOMETHING IN MIND?</p>
+                    <h3>Let's build something <span>worthwhile.</span></h3>
+                    <p>
+                        I'm open to conversations about software, collaboration,
+                        learning opportunities and projects that make a difference.
+                    </p>
+                    <a class="contact-email" href="mailto:your-email@example.com">your-email@example.com <span>↗</span></a>
+                    <div class="social-links">
+                        <a href="https://github.com/Insurmountable-dev" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    </div>
+                </div>
+
+                <!-- This is a front-end form layout. Connect it to an API or form service to receive submissions. -->
+                <form class="contact-form" action="mailto:your-email@example.com" method="post" enctype="text/plain">
+                    <label for="name">Your name</label>
+                    <input id="name" name="name" type="text" placeholder="What should I call you?" required>
+
+                    <label for="email">Email address</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+                    <label for="message">Your message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell me a little about it..." required></textarea>
+
+                    <button class="btn btn-primary" type="submit">Send message <span>↗</span></button>
+                </form>
+            </div>
+        </section>
     </main>
 
+    <footer class="footer">
+        <p>© 2026 <span>Insurmountable-dev</span> · Designed &amp; built by Kevin Njoroge.</p>
+        <a href="#Home">Back to top ↑</a>
+    </footer>
 </body>
 </html>
