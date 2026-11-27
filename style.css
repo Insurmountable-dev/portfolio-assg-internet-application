@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Unbounded:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Playwrite+FR+Trad:wght@100..400&display=swap');
 
 :root{
     --void:#07031a;
@@ -58,6 +59,7 @@ body::before{
     background:radial-gradient(circle,rgba(255,61,154,.35),rgba(120,60,255,.18) 45%,transparent 70%);
     filter:blur(40px);
     animation:drift 15s ease-in-out infinite;
+    
 }
 
 img{
@@ -77,6 +79,7 @@ a{
 
 header{
     position:fixed;
+    z-index:1000;
     inset:0;
     display:flex;
     align-items:stretch;
@@ -140,12 +143,105 @@ header h2{
 
 
 main{
+    /* border:2px solid red; */
     position:relative;
-    top:11vh;
+    top:var(--header-height);
+    min-height:calc(100vh - var(--header-height));
+
+    display:flex;
+    flex-direction:column;
+}
+
+.home{
+    flex-grow:1;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    justify-items:center;
 }
 
 
+.home-left-section{
+    height:100%;
+    width:100%;
+    padding:8rem 10rem;
+    display:flex;
+    flex-direction:column;
+ }
 
+.text-html{
+    color:var(--cyan);
+    font-size:3rem;
+    font-weight:400;
+}
+
+.home-left-section h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    letter-spacing:3px;
+    font-style: normal;
+    font-size:5rem;
+    background: linear-gradient(45deg,rgba(255, 253, 253, 0.829) 5%, var(--star), rgba(50, 2, 241, 0.829),var(--pink));
+    color:transparent;
+    background-clip:text;
+    --webkit-background-clip:text;
+
+}
+
+.home-right-section img{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+}
+
+
+.home-description {
+    max-width: 650px;
+    font-size: 1.9rem;
+    line-height: 1.8;
+    font-weight: 400;
+
+    letter-spacing: 0.2px;
+    padding: 0.75rem 0;
+    color: #a3a3a3;
+    text-wrap: pretty;
+}
+
+.home-navs{
+    padding:2rem 0;
+    display:flex;
+    justify-content:flex-start;
+    align-items:center;
+    gap:2rem;
+    margin-top: 2rem;
+}
+
+.btn{
+    border:none;
+    color:none;
+    padding:2rem 3rem;
+    background-color:transparent;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:white;
+    font-size:1.5rem;
+    font-weight:400;
+    border-radius:20px;
+
+}
+
+.btn:hover{
+    transform:scale(1.1);
+    box-shadow:1px 1px 10px 10px rgba(84, 72, 252, 0.3);
+
+}
+
+.btn-primary{
+    background:linear-gradient(135deg, var(--pink),rgba(224, 21, 224), var(--pink));
+}
+
+.btn-secondary{
+    border:2px solid var(--pink);
+}
 
 
 /*@media Queries*/
